@@ -29,7 +29,7 @@
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
     "drizzle-orm": "^0.45.4",
-    "libphonenumber-js": "1.13.16",
+    "libphonenumber-js": "1.13.17",
     "lucide-react": "^1.80.0",
     "next": "16.4.6",
     "pg": "^8.23.1",
@@ -47,7 +47,7 @@
     "@next/env": "16.4.6",
     "@playwright/test": "1.65.1",
     "@tailwindcss/turbopack": "4.3.5",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.10",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -56,7 +56,7 @@
     "prettier": "^3.10.1",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "packageManager": "bun@1.4.4",
   "engines": {
